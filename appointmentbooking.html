@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>Hospiora</title>
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+    <!-- Fevicon icon -->
+    <link rel="icon" type="image/x-icon" href="images/favicon_io/favicon.ico">
+
+    <!-- Css link -->
+    <link href="style.css" rel="stylesheet">
+
+</head>
+<body>
+    <!-- Navigation start here -->
+    <header>
+         <nav class="navbar">
+              <div class="logo">
+                <a href="home.html"><img src="images/logo.jpg" alt="logo"></a>
+            </div>
+
+            <input type="checkbox" id="menu"> 
+              <label for="menu" class="menu-btn">
+              <i class="fa-solid fa-bars"></i>
+            </label> 
+
+            <ul class="nav-links">
+                <li><a href="home.html"> Home </a></li>
+                <li><a href="about.html"> About Us </a></li>
+                <li><a href="services.html"> Services </a></li>
+                <li><a href="doctorprofile.html"> Doctor Profile </a></li>
+                <li><a href="appointmentbooking.html" class="active"> Appointment Booking </a></li>
+                <li><a href="testimonials.html"> Testimonials </a></li>
+                <li><a href="contact.html"> Contact </a></li>
+            </ul>
+        </nav>
+    </header>
+ <!-- Navigation end here -->
+
+
+<!-- Hero Section -->
+
+<section class="heroappointmentpage">
+
+    <h1>Book an Appointment</h1>
+
+    <p>Schedule your consultation with our experienced specialists.</p>
+
+</section>
+
+<!-- Appointment Section -->
+
+<section class="appointment">
+
+    <!-- Left Side -->
+
+    <div class="appointment-form">
+
+        <h2>Patient Information</h2>
+
+        <form>
+
+            <div class="row">
+
+                <div class="input-box">
+                    <label>Full Name</label>
+                    <input type="text" placeholder="Enter your full name">
+                </div>
+
+                <div class="input-box">
+                    <label>Phone Number</label>
+                    <input type="tel" placeholder="Enter phone number">
+                </div>
+
+            </div>
+
+            <div class="row">
+
+                <div class="input-box">
+                    <label>Email Address</label>
+                    <input type="email" placeholder="Enter email">
+                </div>
+
+                <div class="input-box">
+                    <label>Age</label>
+                    <input type="number" placeholder="Age">
+                </div>
+
+            </div>
+
+            <div class="row">
+
+                <div class="input-box">
+                    <label>Gender</label>
+
+                    <select>
+
+                        <option>Select Gender</option>
+
+                        <option>Male</option>
+
+                        <option>Female</option>
+
+                        <option>Other</option>
+
+                    </select>
+
+                </div>
+
+                <div class="input-box">
+
+                    <label>Department</label>
+
+                    <select>
+
+                        <option>Select Department</option>
+
+                        <option>Cardiology</option>
+
+                        <option>Neurology</option>
+
+                        <option>Orthopedics</option>
+
+                        <option>Pediatrics</option>
+
+                        <option>Gynecology</option>
+
+                    </select>
+
+                </div>
+
+            </div>
+
+            <div class="row">
+
+                <div class="input-box">
+
+                    <label>Select Doctor</label>
+
+                    <select>
+
+                        <option>Select Doctor</option>
+
+                        <option>Dr. John Smith</option>
+
+                        <option>Dr. Sarah Johnson</option>
+
+                        <option>Dr. David Lee</option>
+
+                        <option>Dr. Emily Brown</option>
+
+                        <option>Dr. Michael Thomas</option>
+
+                    </select>
+
+                </div>
+
+                <div class="input-box">
+
+                    <label>Appointment Date</label>
+
+                    <input type="date">
+
+                </div>
+
+            </div>
+
+            <div class="row">
+
+                <div class="input-box">
+
+                    <label>Preferred Time</label>
+
+                    <select>
+
+                        <option>Select Time</option>
+
+                        <option>09:00 AM</option>
+
+                        <option>10:00 AM</option>
+
+                        <option>11:00 AM</option>
+
+                        <option>12:00 PM</option>
+
+                        <option>02:00 PM</option>
+
+                        <option>03:00 PM</option>
+
+                        <option>04:00 PM</option>
+
+                    </select>
+
+                </div>
+
+                <div class="input-box">
+
+                    <label>Appointment Type</label>
+
+                    <select>
+
+                        <option>Hospital Visit</option>
+
+                        <option>Video Consultation</option>
+
+                    </select>
+
+                </div>
+
+            </div>
+
+            <div class="input-box">
+
+                <label>Symptoms / Reason for Visit</label>
+
+                <textarea rows="6"
+                placeholder="Describe your health problem..."></textarea>
+
+            </div>
+
+            <button class="btnappoint">
+                <i class="fa-solid fa-calendar-check"></i>
+                Book Appointment
+            </button>
+
+        </form>
+
+    </div>
+
+    <!-- Right Side -->
+
+    <div class="summary">
+
+        <h2>Appointment Summary</h2>
+
+        <div class="cardappoint">
+
+            <i class="fa-solid fa-user-doctor iconapp"></i>
+
+            <h3>Experienced Specialists</h3>
+
+            <p>
+                Choose from our highly qualified doctors across
+                multiple specialties.
+            </p>
+
+        </div>
+
+        <div class="cardappoint">
+
+            <i class="fa-solid fa-clock icon iconapp"></i>
+
+            <h3>Working Hours</h3>
+
+            <p>
+
+                Monday - Friday<br>
+
+                09:00 AM - 05:00 PM
+
+            </p>
+
+            <p>
+
+                Saturday<br>
+
+                09:00 AM - 01:00 PM
+
+            </p>
+
+        </div>
+
+        <div class="cardappoint">
+
+            <i class="fa-solid fa-phone icon iconapp"></i>
+
+            <h3>Emergency Contact</h3>
+
+            <p>+91 98765 43210</p>
+
+            <p>support@hospiora.com</p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+
+ 
+
+<!-- Footer Section Start Here -->
+
+<footer class="footer">
+
+    <div class="footer-container">
+
+        <!-- About -->
+        <div class="footer-box">
+            <h2>Hospiora</h2>
+
+            <p>
+                Hospiora is committed to providing quality healthcare services
+                with experienced doctors, modern facilities, and compassionate
+                patient care.
+            </p>
+
+            <div class="social-icons">
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-x-twitter"></i></a>
+                <a href="#"><i class="fab fa-linkedin-in"></i></a>
+            </div>
+        </div>
+
+        <!-- Quick Links -->
+        <div class="footer-box">
+            <h3>Quick Links</h3>
+
+            <ul>
+                <li><a href="home.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="doctorprofile.html">Doctors</a></li>
+                <li><a href="appointmentbooking.html">Appointment</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+
+        <!-- Services -->
+        <div class="footer-box">
+            <h3>Healthcare Services</h3>
+
+            <ul>
+                <li><a href="emergencycare.html">Emergency Care</a></li>
+                <li><a href="cardiology.html">Cardiology</a></li>
+                <li><a href="neurologyservices.html">Neurology</a></li>
+                <li><a href="orthopedicsservices.html">Orthopedics</a></li>
+                <li><a href="pediatricsservices.html">Pediatrics</a></li>
+                <li><a href="laboratoryservices.html">Laboratory</a></li>
+            </ul>
+        </div>
+
+        <!-- Contact -->
+        <div class="footer-box">
+            <h3>Contact Us</h3>
+
+            <p><i class="fa-solid fa-location-dot"></i> 123 Medical Street, Pune, India</p>
+
+            <p><i class="fa-solid fa-phone"></i> +91 98765 43210</p>
+
+            <p><i class="fa-solid fa-envelope"></i> info@beahealth.com</p>
+
+            <p><i class="fa-solid fa-clock"></i> Open 24/7 Emergency Services</p>
+        </div>
+
+    </div>
+
+    <hr>
+
+    <div class="footer-bottom">
+        <p>
+            © 2026 <strong>Hospiora</strong>. All Rights Reserved.
+        
+        </p>
+    </div>
+
+</footer>
+
+</body>
+</html>
